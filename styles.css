@@ -1,0 +1,174 @@
+:root {
+  color-scheme: light;
+  --canvas: #f6f4fb;
+  --paper: #fff;
+  --ink: #282335;
+  --muted: #5d536f;
+  --brand: #4a00b7;
+  --brand-dark: #39008e;
+  --border: #ded7ea;
+  --highlight: #f0e9fb;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+a {
+  color: var(--brand);
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 0.1875rem solid var(--brand-dark);
+  outline-offset: 0.1875rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1;
+  padding: 0.5rem 0.75rem;
+  background: var(--paper);
+}
+
+.skip-link:not(:focus) {
+  transform: translateY(calc(-100% - 1rem));
+}
+
+.shell {
+  width: min(100% - 2rem, 46rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding-block: 0.5rem;
+}
+
+.brand {
+  color: var(--brand-dark);
+  font-size: 1.25rem;
+  font-weight: 750;
+}
+
+main {
+  padding-block: clamp(1.5rem, 5vw, 3rem) 3rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: clamp(2rem, 1.4rem + 3vw, 3.25rem);
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: clamp(1.375rem, 1.1rem + 1.25vw, 1.875rem);
+  margin: 0 0 1rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 1.375rem 0 0.5rem;
+}
+
+p {
+  margin: 0 0 0.875rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.page-nav {
+  margin-bottom: 1.5rem;
+}
+
+.page-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.page-nav a,
+.language,
+.action {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.page-nav a,
+.language,
+.panel {
+  background: var(--paper);
+}
+
+.page-nav a:hover,
+.language:hover {
+  background: var(--highlight);
+  text-decoration: underline;
+}
+
+.panel {
+  margin-bottom: 1rem;
+  padding: clamp(1rem, 3.5vw, 1.875rem);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  scroll-margin-top: 0.75rem;
+}
+
+.deletion {
+  border-color: var(--brand);
+}
+
+.action {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--paper);
+}
+
+.action:hover {
+  background: var(--brand-dark);
+  text-decoration: underline;
+}
+
+.contact-note {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
+.contact-address {
+  overflow-wrap: anywhere;
+}
